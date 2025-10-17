@@ -1,0 +1,1 @@
+print("Import moodulu: " + __name__)
